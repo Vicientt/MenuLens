@@ -1,0 +1,33 @@
+---
+description: FastAPI/Python backend conventions for MenuLens
+globs: backend/**/*.py
+alwaysApply: false
+---
+
+# Backend Conventions (FastAPI)
+
+## Recommendation must stay deterministic
+
+The recommendation brain is plain Python, not the LLM. Calorie numbers come from
+`dish_templates`, never from a model guess.
+
+```python
+# ❌ BAD — asking the LLM for a number
+calories = llm.invoke(f"How many calories in {item.name}?")
+
+# ✅ GOOD — deterministic lookup + range
+group = classify_dish(item.name)          # cache-first, LLM only if unknown
+cmin, cmax, conf = estimate_calorie_range(group, restaurant_id)
+```
+
+## Call the LLM only when necessary
+
+- Known dish → read `dish_name_mappings`, no LLM.
+- Unknown dish → LLM once, then persist the mapping.
+- Hash images/text and check the cache tables before OCR or LLM parsing.
+
+## API & errors
+
+- Validate request/response bodies with Pydantic models.
+- On menu-parse failure, return the raw OCR text so the frontend can let the user edit.
+- Read secrets from environment variables; never hardcode keys.

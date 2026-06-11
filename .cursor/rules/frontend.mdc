@@ -1,0 +1,33 @@
+---
+description: Next.js/TypeScript frontend conventions for MenuLens
+globs: frontend/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Frontend Conventions (Next.js)
+
+## Stack
+
+Use Next.js (App Router) + TypeScript + Tailwind CSS + shadcn/ui. Mobile-first, since
+users scan menus on their phones.
+
+## Component patterns
+
+- Functional components only; extract reusable logic into custom hooks.
+- Keep API calls in a typed client layer, not inline in components.
+- Mirror backend Pydantic shapes with shared TypeScript types.
+
+## Product flow to respect
+
+Restaurant info → DB check → menu upload (only if needed) → goal input → results.
+Never prompt for a menu upload before the restaurant lookup runs.
+
+## UX rules
+
+- Show calorie **ranges + confidence**, never a single exact number.
+- After OCR, always let the user confirm/edit parsed menu items before recommending.
+
+```tsx
+// ✅ Range, not a fake exact number
+<p>Estimated: {item.calorieMin}–{item.calorieMax} cal · {item.confidence}</p>
+```
