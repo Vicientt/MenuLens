@@ -26,6 +26,7 @@ If you are new to the project, read them in this order:
 10. [`08-build-roadmap.md`](./08-build-roadmap.md) — Foundations and build phases (0–8).
 11. [`09-mvp-scope.md`](./09-mvp-scope.md) — MVP scope, user flows, and final checklist.
 12. [`10-external-services.md`](./10-external-services.md) — API keys and third-party services.
+13. [`11-theme-and-design.md`](./11-theme-and-design.md) — Visual design system: colors, typography, components, tokens.
 
 ---
 
@@ -45,6 +46,7 @@ If you are new to the project, read them in this order:
 | [`08-build-roadmap.md`](./08-build-roadmap.md) | Foundations 1–6 and build phases 0–8. |
 | [`09-mvp-scope.md`](./09-mvp-scope.md) | What is / is not in the MVP, user flows, checklist. |
 | [`10-external-services.md`](./10-external-services.md) | Required vs optional external APIs and keys. |
+| [`11-theme-and-design.md`](./11-theme-and-design.md) | Color palette, typography, component patterns, Tailwind/CSS tokens, accessibility. |
 
 ---
 
