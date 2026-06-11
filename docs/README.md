@@ -20,7 +20,7 @@ If you are new to the project, read them in this order:
 4. [`03-architecture.md`](./03-architecture.md) — Full system architecture and tech stack.
 5. [`04-database-schema.md`](./04-database-schema.md) — All Postgres tables.
 6. [`05-api-endpoints.md`](./05-api-endpoints.md) — FastAPI endpoint contract.
-7. [`features/`](./features/README.md) — Detailed spec for each of the 11 features.
+7. [`features/`](./features/README.md) — Detailed spec for each of the 10 features.
 8. [`06-ai-and-langchain.md`](./06-ai-and-langchain.md) — Where LLM/LangChain fits (and why not LangGraph yet).
 9. [`07-caching-and-optimization.md`](./07-caching-and-optimization.md) — Cost-saving and scaling rules.
 10. [`08-build-roadmap.md`](./08-build-roadmap.md) — Foundations and build phases (0–8).
@@ -40,7 +40,7 @@ If you are new to the project, read them in this order:
 | [`03-architecture.md`](./03-architecture.md) | Frontend, backend, DB, auth, storage, AI, OCR, cache, hosting. |
 | [`04-database-schema.md`](./04-database-schema.md) | Every table with columns and relationships. |
 | [`05-api-endpoints.md`](./05-api-endpoints.md) | REST endpoints, request/response shapes. |
-| [`features/`](./features/README.md) | One file per feature (Features 1–11). |
+| [`features/`](./features/README.md) | One file per feature (Features 1–10). |
 | [`06-ai-and-langchain.md`](./06-ai-and-langchain.md) | LLM responsibilities, prompt roles, LangGraph deferral. |
 | [`07-caching-and-optimization.md`](./07-caching-and-optimization.md) | The 6 optimization rules and cache strategy. |
 | [`08-build-roadmap.md`](./08-build-roadmap.md) | Foundations 1–6 and build phases 0–8. |
@@ -61,7 +61,6 @@ If you are new to the project, read them in this order:
 | 5 | Calorie Range Estimator | [features/05-calorie-estimator.md](./features/05-calorie-estimator.md) |
 | 6 | Recommendation Engine | [features/06-recommendation-engine.md](./features/06-recommendation-engine.md) |
 | 7 | Explanation Generator | [features/07-explanation-generator.md](./features/07-explanation-generator.md) |
-| 8 | Order Script Generator | [features/08-order-script-generator.md](./features/08-order-script-generator.md) |
-| 9 | Saved Restaurants | [features/09-saved-restaurants.md](./features/09-saved-restaurants.md) |
-| 10 | Compare Saved Restaurants | [features/10-compare-restaurants.md](./features/10-compare-restaurants.md) |
-| 11 | Restaurant Memory | [features/11-restaurant-memory.md](./features/11-restaurant-memory.md) |
+| 8 | Saved Restaurants | [features/08-saved-restaurants.md](./features/08-saved-restaurants.md) |
+| 9 | Compare Saved Restaurants | [features/09-compare-restaurants.md](./features/09-compare-restaurants.md) |
+| 10 | Restaurant Memory | [features/10-restaurant-memory.md](./features/10-restaurant-memory.md) |

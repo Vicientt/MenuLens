@@ -17,7 +17,7 @@ rice/noodle size thay đổi.
 1. Get menu item.
 2. Get `dish_group` from classification (Feature 3).
 3. Retrieve `dish_template` (Feature 4).
-4. Apply restaurant memory modifier if available (Feature 11).
+4. Apply restaurant memory modifier if available (Feature 10).
 5. Return `calorie_min`, `calorie_max`, `confidence`.
 
 ## MVP logic

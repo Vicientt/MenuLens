@@ -65,7 +65,7 @@ This is soup/salad-based, gives high volume, and has lower oil and carb risk
 than fried noodles or fried rice.
 
 Second choice:
-Basil Chicken + half rice, sauce light
+Basil Chicken
 
 Estimated:
 650–950 calories

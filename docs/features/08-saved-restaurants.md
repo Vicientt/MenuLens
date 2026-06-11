@@ -1,4 +1,4 @@
-# Feature 9 — Saved Restaurants
+# Feature 8 — Saved Restaurants
 
 ## Purpose
 

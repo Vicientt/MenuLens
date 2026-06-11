@@ -9,7 +9,6 @@ Used for:
 - structured JSON parsing
 - unknown dish classification
 - explanation generation
-- order script generation
 
 ### 2. Supabase URL + anon key + service role key
 

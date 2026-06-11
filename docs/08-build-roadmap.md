@@ -69,7 +69,7 @@ Build a LangChain prompt:
 
 ```text
 Input:  goal, top choices, avoid list, reason codes
-Output: short explanation, order advice
+Output: short explanation
 ```
 
 ---

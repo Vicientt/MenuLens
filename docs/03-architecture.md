@@ -87,7 +87,7 @@ Gemini Flash / Gemini Flash-Lite
 ```
 
 Purpose: OCR cleanup, structured menu parsing, unknown dish classification, explanation
-generation, order script generation.
+generation.
 
 ## OCR
 

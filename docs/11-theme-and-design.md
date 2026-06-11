@@ -119,7 +119,6 @@ Calorie range emphasis example: number in `text-lg font-semibold`, the `–` and
 │ 550–800 cal · medium confidence      │   ← tabular numbers, muted unit
 │ [low oil] [low carb] [high volume]   │   ← risk/reason chips
 │ Why: soup/salad-based, high volume…  │   ← explanation (muted-foreground)
-│              [ View order script → ] │   ← accent text button
 └─────────────────────────────────────┘
 ```
 

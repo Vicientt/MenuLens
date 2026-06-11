@@ -8,8 +8,7 @@ LangChain **is** useful in the MVP. Use it for:
 2. Structured menu JSON extraction
 3. Unknown dish classification
 4. Explanation generation
-5. Order script generation
-6. Optional retrieval from a dish-template knowledge base
+5. Optional retrieval from a dish-template knowledge base
 
 ## The separation of concerns
 
@@ -63,7 +62,7 @@ LangGraph: later
 | Unknown dish (`Khao Soi`) | ✅ Once, then save the mapping |
 | Every dish on a menu | ❌ Never call per-dish blindly |
 | OCR text cleanup / structured parse | ✅ Yes (cached by text hash) |
-| Explanation / order script | ✅ Yes (cached by recommendation key) |
+| Explanation generation | ✅ Yes (cached by recommendation key) |
 
 See [`07-caching-and-optimization.md`](./07-caching-and-optimization.md) for the cache
 rules that keep LLM usage minimal.

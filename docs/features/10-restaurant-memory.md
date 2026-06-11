@@ -1,4 +1,4 @@
-# Feature 11 — Restaurant Memory
+# Feature 10 — Restaurant Memory
 
 ## Purpose
 

@@ -1,4 +1,4 @@
-# Feature 10 — Compare Saved Restaurants
+# Feature 9 — Compare Saved Restaurants
 
 ## Purpose
 
