@@ -1,0 +1,43 @@
+# Environment
+.env
+.env.local
+.env.*.local
+.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build pipeline outputs / downloads (see backend/seed/source_data/README.md)
+backend/seed/source_data/*.xlsx
+backend/seed/source_data/*.xls
+backend/seed/source_data/*.csv
+backend/seed/build_output/usda_cache/
+
+# Generated at build time — commit after a verified build, or regenerate locally
+# backend/seed/dish_templates.generated.json
+# backend/seed/dish_name_mappings.generated.json
+coverage/
+htmlcov/
