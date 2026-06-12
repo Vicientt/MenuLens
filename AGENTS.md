@@ -14,9 +14,9 @@ templates, calorie ranges, and goal-based recommendation. Full spec lives in `do
 - **Frontend:** Next.js + TypeScript + Tailwind CSS + shadcn/ui → `frontend/`
 - **Backend:** FastAPI + Python → `backend/`
 - **Database/Auth/Storage:** Supabase (Postgres)
-- **AI:** LangChain + Gemini Flash / Flash-Lite
-- **OCR:** Tesseract (MVP), Gemini Vision (fallback)
-- **Hosting:** Cloudflare Pages (FE), Google Cloud Run (BE), Supabase (DB)
+- **AI:** LangChain + OpenAI (`gpt-4o-mini` default)
+- **OCR / menu parse:** OpenAI Vision (cloud — no local Tesseract)
+- **Hosting:** Vercel (FE), Google Cloud Run (BE), Supabase (DB)
 
 ## Core architectural rule (do not violate)
 
@@ -57,12 +57,17 @@ git log -1 --format='%an <%ae>%n%cn <%ce>%n%B'   # must show NO Co-authored-by l
 
 ## Commands
 
-> Update these once the projects are scaffolded.
-
 ```bash
 # Backend (FastAPI)
 cd backend && uvicorn app.main:app --reload     # dev server
 cd backend && pytest                             # tests
+
+# Build dish_templates from USDA + MenuStat (one-time, before seed)
+cd backend && PYTHONPATH=. python -m seed.build_dish_templates
+# Setup: backend/seed/source_data/README.md
+
+# Seed Supabase (requires generated JSON from build step)
+cd backend && PYTHONPATH=. python -m seed.seed_data
 
 # Frontend (Next.js)
 cd frontend && npm run dev                        # dev server
@@ -76,3 +81,26 @@ cd frontend && npm run build && npm run lint      # build + lint
 - API contract → `docs/05-api-endpoints.md`
 - Caching rules → `docs/07-caching-and-optimization.md`
 - MVP scope → `docs/09-mvp-scope.md`
+
+## Codex (`.codex/`)
+
+Codex reads this file plus nested `AGENTS.md` files (`backend/`, `frontend/`). For deeper routing:
+
+| Resource | Path |
+| --- | --- |
+| Codebase map | `.codex/codebase_index.md` |
+| Backend conventions | `.codex/instructions/backend.md` |
+| Frontend conventions | `.codex/instructions/frontend.md` |
+| Feature / bug work | `.codex/workflows/Developer.workflow` |
+| Doc updates after code | `.codex/workflows/Doc_Updater.workflow` |
+
+Before broad exploration, read `.codex/codebase_index.md`. Skip it when the relevant files are already obvious.
+
+## Cursor (`.cursor/`)
+
+Scoped rules for Cursor IDE:
+
+- `backend/**/*.py` → `.cursor/rules/backend.mdc`
+- `frontend/**/*.{ts,tsx}` → `.cursor/rules/frontend.mdc`
+
+Keep `.cursor/rules/` and `.codex/instructions/` in sync when conventions change.
