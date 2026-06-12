@@ -1,0 +1,1342 @@
+[
+  {
+    "dish_name": "tom yum",
+    "dish_group": "clear_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "miso soup",
+    "dish_group": "clear_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "hot and sour soup",
+    "dish_group": "clear_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "clear soup",
+    "dish_group": "clear_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "clam chowder",
+    "dish_group": "cream_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cream soup",
+    "dish_group": "cream_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bisque",
+    "dish_group": "cream_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cream of mushroom soup",
+    "dish_group": "cream_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pho",
+    "dish_group": "broth_noodle_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "udon soup",
+    "dish_group": "broth_noodle_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "beef noodle soup",
+    "dish_group": "broth_noodle_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken noodle soup",
+    "dish_group": "broth_noodle_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "ramen",
+    "dish_group": "rich_noodle_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "tonkotsu ramen",
+    "dish_group": "rich_noodle_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "laksa",
+    "dish_group": "rich_noodle_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bun bo hue",
+    "dish_group": "rich_noodle_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "beef stew",
+    "dish_group": "stew_or_braised_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "braised soup",
+    "dish_group": "stew_or_braised_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "goulash",
+    "dish_group": "stew_or_braised_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "jigae",
+    "dish_group": "stew_or_braised_soup",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "hot pot",
+    "dish_group": "hot_pot_style",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "shabu shabu",
+    "dish_group": "hot_pot_style",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "sukiyaki",
+    "dish_group": "hot_pot_style",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "malatang",
+    "dish_group": "hot_pot_style",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pad thai",
+    "dish_group": "fried_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pad see ew",
+    "dish_group": "fried_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "lo mein",
+    "dish_group": "fried_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chow mein",
+    "dish_group": "fried_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "stir fried noodles",
+    "dish_group": "fried_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "dan dan noodles",
+    "dish_group": "sauced_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "jajangmyeon",
+    "dish_group": "sauced_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "spicy noodles",
+    "dish_group": "sauced_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "sesame noodles",
+    "dish_group": "sauced_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cold noodles",
+    "dish_group": "cold_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bun thit nuong",
+    "dish_group": "cold_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "naengmyeon",
+    "dish_group": "cold_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "soba salad",
+    "dish_group": "cold_noodle",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fettuccine alfredo",
+    "dish_group": "pasta_cream_sauce",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "carbonara",
+    "dish_group": "pasta_cream_sauce",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cream pasta",
+    "dish_group": "pasta_cream_sauce",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pasta cream sauce",
+    "dish_group": "pasta_cream_sauce",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "spaghetti marinara",
+    "dish_group": "pasta_tomato_sauce",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pasta tomato sauce",
+    "dish_group": "pasta_tomato_sauce",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pomodoro",
+    "dish_group": "pasta_tomato_sauce",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "arrabbiata",
+    "dish_group": "pasta_tomato_sauce",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "aglio e olio",
+    "dish_group": "pasta_oil_based",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pesto pasta",
+    "dish_group": "pasta_oil_based",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "olive oil pasta",
+    "dish_group": "pasta_oil_based",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "garlic noodles",
+    "dish_group": "pasta_oil_based",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "mac and cheese",
+    "dish_group": "mac_and_cheese",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "macaroni and cheese",
+    "dish_group": "mac_and_cheese",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cheese pasta",
+    "dish_group": "mac_and_cheese",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried rice",
+    "dish_group": "fried_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "thai fried rice",
+    "dish_group": "fried_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "kimchi fried rice",
+    "dish_group": "fried_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chinese fried rice",
+    "dish_group": "fried_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "com tam",
+    "dish_group": "rice_plate_grilled_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grilled chicken rice",
+    "dish_group": "rice_plate_grilled_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "teriyaki chicken rice",
+    "dish_group": "rice_plate_grilled_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grilled pork rice",
+    "dish_group": "rice_plate_grilled_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "basil chicken rice",
+    "dish_group": "rice_plate_stir_fry",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "stir fry chicken rice",
+    "dish_group": "rice_plate_stir_fry",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "beef broccoli rice",
+    "dish_group": "rice_plate_stir_fry",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "orange chicken rice",
+    "dish_group": "rice_plate_saucy",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "general tso chicken rice",
+    "dish_group": "rice_plate_saucy",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "saucy chicken rice",
+    "dish_group": "rice_plate_saucy",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "teriyaki bowl",
+    "dish_group": "rice_bowl",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken bowl",
+    "dish_group": "rice_bowl",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "beef bowl",
+    "dish_group": "rice_bowl",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "rice bowl",
+    "dish_group": "rice_bowl",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grain bowl",
+    "dish_group": "grain_bowl",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "quinoa bowl",
+    "dish_group": "grain_bowl",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "power bowl",
+    "dish_group": "grain_bowl",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "harvest bowl",
+    "dish_group": "grain_bowl",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bibimbap",
+    "dish_group": "bibimbap_style",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "korean rice bowl",
+    "dish_group": "bibimbap_style",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "dolsot bibimbap",
+    "dish_group": "bibimbap_style",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "congee",
+    "dish_group": "porridge_congee",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "rice porridge",
+    "dish_group": "porridge_congee",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "jook",
+    "dish_group": "porridge_congee",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "porridge",
+    "dish_group": "porridge_congee",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "thai green curry",
+    "dish_group": "coconut_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "thai red curry",
+    "dish_group": "coconut_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "coconut curry",
+    "dish_group": "coconut_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "panang curry",
+    "dish_group": "coconut_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "butter chicken",
+    "dish_group": "cream_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "tikka masala",
+    "dish_group": "cream_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "korma",
+    "dish_group": "cream_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cream curry",
+    "dish_group": "cream_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "vindaloo",
+    "dish_group": "tomato_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "rogan josh",
+    "dish_group": "tomato_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "tomato curry",
+    "dish_group": "tomato_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "japanese curry",
+    "dish_group": "tomato_curry_with_rice",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chana masala",
+    "dish_group": "dry_curry_or_masala",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "dry curry",
+    "dish_group": "dry_curry_or_masala",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "keema",
+    "dish_group": "dry_curry_or_masala",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "aloo gobi",
+    "dish_group": "dry_curry_or_masala",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "beef stew with rice",
+    "dish_group": "stew_with_starch",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "gumbo rice",
+    "dish_group": "stew_with_starch",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "jambalaya",
+    "dish_group": "stew_with_starch",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "stew with potatoes",
+    "dish_group": "stew_with_starch",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grilled chicken plate",
+    "dish_group": "grilled_protein_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken satay",
+    "dish_group": "grilled_protein_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grilled pork plate",
+    "dish_group": "grilled_protein_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "kebab plate",
+    "dish_group": "grilled_protein_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "roast chicken",
+    "dish_group": "roasted_protein_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "roasted pork",
+    "dish_group": "roasted_protein_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "roasted turkey plate",
+    "dish_group": "roasted_protein_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "stir fried chicken",
+    "dish_group": "stir_fried_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "beef broccoli",
+    "dish_group": "stir_fried_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "mongolian beef",
+    "dish_group": "stir_fried_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "kung pao chicken",
+    "dish_group": "stir_fried_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "orange chicken",
+    "dish_group": "deep_fried_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "general tso chicken",
+    "dish_group": "deep_fried_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried chicken entree",
+    "dish_group": "deep_fried_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "katsu",
+    "dish_group": "breaded_cutlet",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "schnitzel",
+    "dish_group": "breaded_cutlet",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "breaded chicken cutlet",
+    "dish_group": "breaded_cutlet",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken parmesan",
+    "dish_group": "breaded_cutlet",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bbq ribs",
+    "dish_group": "bbq_meat_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bbq brisket",
+    "dish_group": "bbq_meat_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "korean bbq plate",
+    "dish_group": "bbq_meat_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "barbecue plate",
+    "dish_group": "bbq_meat_plate",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grilled salmon",
+    "dish_group": "seafood_grilled",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grilled shrimp",
+    "dish_group": "seafood_grilled",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grilled fish",
+    "dish_group": "seafood_grilled",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "seafood grill",
+    "dish_group": "seafood_grilled",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried fish",
+    "dish_group": "seafood_fried",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried shrimp",
+    "dish_group": "seafood_fried",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fish and chips",
+    "dish_group": "seafood_fried",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried seafood",
+    "dish_group": "seafood_fried",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "tofu stir fry",
+    "dish_group": "tofu_or_plant_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "tempeh bowl",
+    "dish_group": "tofu_or_plant_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "plant protein bowl",
+    "dish_group": "tofu_or_plant_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "vegetarian protein",
+    "dish_group": "tofu_or_plant_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "turkey sandwich",
+    "dish_group": "sandwich_lean",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken sandwich",
+    "dish_group": "sandwich_lean",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "lean sandwich",
+    "dish_group": "sandwich_lean",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "meatball sub",
+    "dish_group": "sandwich_saucy",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "philly cheesesteak",
+    "dish_group": "sandwich_saucy",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "saucy sandwich",
+    "dish_group": "sandwich_saucy",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken wrap",
+    "dish_group": "wrap",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "vegetable wrap",
+    "dish_group": "wrap",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "protein wrap",
+    "dish_group": "wrap",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "burrito",
+    "dish_group": "burrito",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bean burrito",
+    "dish_group": "burrito",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken burrito",
+    "dish_group": "burrito",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "beef burrito",
+    "dish_group": "burrito",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "taco",
+    "dish_group": "taco",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fish taco",
+    "dish_group": "taco",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken taco",
+    "dish_group": "taco",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "street taco",
+    "dish_group": "taco",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "burger",
+    "dish_group": "burger",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cheeseburger",
+    "dish_group": "burger",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "hamburger",
+    "dish_group": "burger",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "double burger",
+    "dish_group": "burger",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried chicken sandwich",
+    "dish_group": "fried_chicken_sandwich",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "crispy chicken sandwich",
+    "dish_group": "fried_chicken_sandwich",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "gyro",
+    "dish_group": "gyro_shawarma",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "shawarma",
+    "dish_group": "gyro_shawarma",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "doner kebab",
+    "dish_group": "gyro_shawarma",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "falafel pita",
+    "dish_group": "gyro_shawarma",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "banh mi",
+    "dish_group": "banh_mi",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "vietnamese sandwich",
+    "dish_group": "banh_mi",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "green salad",
+    "dish_group": "green_salad_light",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "garden salad",
+    "dish_group": "green_salad_light",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "side salad",
+    "dish_group": "green_salad_light",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "chicken salad",
+    "dish_group": "salad_with_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "salmon salad",
+    "dish_group": "salad_with_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "steak salad",
+    "dish_group": "salad_with_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "protein salad",
+    "dish_group": "salad_with_protein",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "caesar salad",
+    "dish_group": "salad_creamy_dressing",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "ranch salad",
+    "dish_group": "salad_creamy_dressing",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cobb salad",
+    "dish_group": "salad_creamy_dressing",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "creamy dressing salad",
+    "dish_group": "salad_creamy_dressing",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "coleslaw",
+    "dish_group": "slaw",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "slaw",
+    "dish_group": "slaw",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cabbage salad",
+    "dish_group": "slaw",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "steamed vegetables",
+    "dish_group": "vegetable_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "grilled vegetables",
+    "dish_group": "vegetable_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "vegetable side",
+    "dish_group": "vegetable_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "seaweed salad",
+    "dish_group": "seaweed_salad",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "wakame salad",
+    "dish_group": "seaweed_salad",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fresh roll",
+    "dish_group": "fresh_roll_or_summer_roll",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "summer roll",
+    "dish_group": "fresh_roll_or_summer_roll",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "goi cuon",
+    "dish_group": "fresh_roll_or_summer_roll",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "spring rolls",
+    "dish_group": "fried_appetizer",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "egg rolls",
+    "dish_group": "fried_appetizer",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "crab rangoon",
+    "dish_group": "fried_appetizer",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "tempura",
+    "dish_group": "fried_appetizer",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "steamed dumplings",
+    "dish_group": "dumpling_steamed",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "gyoza steamed",
+    "dish_group": "dumpling_steamed",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "momo steamed",
+    "dish_group": "dumpling_steamed",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried dumplings",
+    "dish_group": "dumpling_fried",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "potstickers",
+    "dish_group": "dumpling_fried",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried gyoza",
+    "dish_group": "dumpling_fried",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fries",
+    "dish_group": "fries_or_potato_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "french fries",
+    "dish_group": "fries_or_potato_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "tater tots",
+    "dish_group": "fries_or_potato_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "potato wedges",
+    "dish_group": "fries_or_potato_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "steamed rice",
+    "dish_group": "rice_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "extra rice",
+    "dish_group": "rice_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "white rice",
+    "dish_group": "rice_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "brown rice",
+    "dish_group": "rice_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "side noodles",
+    "dish_group": "noodle_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "garlic noodles side",
+    "dish_group": "noodle_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "plain noodles",
+    "dish_group": "noodle_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bread",
+    "dish_group": "bread_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "naan",
+    "dish_group": "bread_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "garlic bread",
+    "dish_group": "bread_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "dinner roll",
+    "dish_group": "bread_side",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "dipping sauce",
+    "dish_group": "sauce_or_dip",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "aioli",
+    "dish_group": "sauce_or_dip",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "ranch dip",
+    "dish_group": "sauce_or_dip",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cheese dip",
+    "dish_group": "sauce_or_dip",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cake",
+    "dish_group": "cake_pastry",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cheesecake",
+    "dish_group": "cake_pastry",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pastry",
+    "dish_group": "cake_pastry",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "tiramisu",
+    "dish_group": "cake_pastry",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "ice cream",
+    "dish_group": "ice_cream",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "gelato",
+    "dish_group": "ice_cream",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "soft serve",
+    "dish_group": "ice_cream",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "milkshake dessert",
+    "dish_group": "ice_cream",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried banana",
+    "dish_group": "fried_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "churros",
+    "dish_group": "fried_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fried ice cream",
+    "dish_group": "fried_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "donut",
+    "dish_group": "fried_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "mango sticky rice",
+    "dish_group": "sweet_rice_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "rice pudding",
+    "dish_group": "sweet_rice_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "sweet rice",
+    "dish_group": "sweet_rice_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "flan",
+    "dish_group": "custard_pudding",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "pudding",
+    "dish_group": "custard_pudding",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "custard",
+    "dish_group": "custard_pudding",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "creme brulee",
+    "dish_group": "custard_pudding",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cookie",
+    "dish_group": "cookie_brownie",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "brownie",
+    "dish_group": "cookie_brownie",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "blondie",
+    "dish_group": "cookie_brownie",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fruit cup",
+    "dish_group": "fruit_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fruit dessert",
+    "dish_group": "fruit_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "sorbet",
+    "dish_group": "fruit_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fruit plate",
+    "dish_group": "fruit_dessert",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "diet soda",
+    "dish_group": "zero_calorie_drink",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "unsweetened tea",
+    "dish_group": "zero_calorie_drink",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "sparkling water",
+    "dish_group": "zero_calorie_drink",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "black coffee",
+    "dish_group": "zero_calorie_drink",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "soda",
+    "dish_group": "sweetened_drink",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "sweet tea",
+    "dish_group": "sweetened_drink",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "lemonade",
+    "dish_group": "sweetened_drink",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "juice drink",
+    "dish_group": "sweetened_drink",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "boba tea",
+    "dish_group": "milk_tea_boba",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "milk tea",
+    "dish_group": "milk_tea_boba",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "bubble tea",
+    "dish_group": "milk_tea_boba",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "thai tea",
+    "dish_group": "milk_tea_boba",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "smoothie",
+    "dish_group": "smoothie",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "fruit smoothie",
+    "dish_group": "smoothie",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "protein smoothie",
+    "dish_group": "smoothie",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "latte",
+    "dish_group": "coffee_milk_sugar",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "mocha",
+    "dish_group": "coffee_milk_sugar",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "frappuccino",
+    "dish_group": "coffee_milk_sugar",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "sweet coffee",
+    "dish_group": "coffee_milk_sugar",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cocktail",
+    "dish_group": "alcohol_cocktail",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "margarita",
+    "dish_group": "alcohol_cocktail",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "mixed drink",
+    "dish_group": "alcohol_cocktail",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "mojito",
+    "dish_group": "alcohol_cocktail",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "beer",
+    "dish_group": "beer_wine",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "wine",
+    "dish_group": "beer_wine",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "sake",
+    "dish_group": "beer_wine",
+    "confidence": "high"
+  },
+  {
+    "dish_name": "cider",
+    "dish_group": "beer_wine",
+    "confidence": "high"
+  }
+]
