@@ -51,13 +51,13 @@ Receive a menu image, hash it, and store it.
 
 - generate `image_hash`
 - check `menu_scan_cache` → reuse parsed menu if hit
-- otherwise store image and queue OCR
+- otherwise store image and parse it with the OpenAI vision model
 
 ## `POST /menus/parse`
 
-Run OCR → LangChain cleanup → structured `menu_items` → save to DB.
+Run OpenAI vision parse through LangChain → structured `menu_items` → save to DB.
 
-- on parser failure: return raw OCR text so the user can manually edit menu items.
+- on parser failure: return any raw visible text captured so the user can manually edit menu items.
 
 ## `POST /recommend/menu`
 

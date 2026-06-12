@@ -11,10 +11,10 @@
                 ┌──────────────┼───────────────┐
                 ▼              ▼                ▼
          ┌────────────┐ ┌────────────┐  ┌──────────────┐
-         │ OCR        │ │ LangChain  │  │ Supabase     │
-         │ (Tesseract │ │ + Gemini   │  │ Storage      │
-         │ / Gemini   │ │ (parse,    │  │ (menu images)│
-         │  Vision)   │ │  explain)  │  └──────────────┘
+         │ OpenAI     │ │ LangChain  │  │ Supabase     │
+         │ Vision API │ │ + OpenAI   │  │ Storage      │
+         │ (menu      │ │ (parse,    │  │ (menu images)│
+         │  parsing)  │ │  explain)  │  └──────────────┘
          └────────────┘ └────────────┘
 ```
 
@@ -49,7 +49,8 @@ FastAPI
 Python
 ```
 
-Purpose: restaurant lookup, menu upload, OCR/LLM pipeline, recommendation engine, cache
+Purpose: restaurant lookup, menu upload, OpenAI vision parsing pipeline,
+recommendation engine, cache
 layer, API endpoints.
 
 ## Database
@@ -83,18 +84,21 @@ Purpose: menu images (and possibly dish photos later).
 
 ```text
 LangChain
-Gemini Flash / Gemini Flash-Lite
+OpenAI text + vision models
 ```
 
-Purpose: OCR cleanup, structured menu parsing, unknown dish classification, explanation
+Purpose: structured menu image parsing, unknown dish classification, explanation
 generation.
 
-## OCR
+## Menu Image Parsing
 
 ```text
-Tesseract OCR for MVP
-Gemini Vision if OCR is too weak
+OpenAI vision model through LangChain
 ```
+
+The MVP does not use Tesseract or Gemini. Uploaded menu images are sent to the
+configured OpenAI vision model, which returns structured menu items plus raw visible
+menu text.
 
 ## Cache
 
@@ -103,7 +107,7 @@ MVP:    Postgres cache tables (recommendation_cache, menu_scan_cache)
 Later:  Upstash Redis / Cloudflare KV
 ```
 
-Purpose: avoid repeated OCR, repeated LLM calls, and repeated recommendation
+Purpose: avoid repeated image parsing, repeated LLM calls, and repeated recommendation
 computations. See [`07-caching-and-optimization.md`](./07-caching-and-optimization.md).
 
 ## Hosting

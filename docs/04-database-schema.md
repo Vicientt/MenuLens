@@ -11,6 +11,7 @@ saved_restaurants
 menus
 menu_items
 dish_templates
+dish_courses
 dish_name_mappings
 recommendation_cache
 menu_scan_cache
@@ -83,7 +84,7 @@ The core "knowledge base" for recommendation.
 ```text
 id
 dish_group
-examples
+meal_course
 calorie_min
 calorie_max
 protein_score
@@ -93,6 +94,33 @@ carb_risk
 confidence_default
 reason
 ```
+
+`meal_course` controls combo building and high-level menu grouping. It should be one of:
+
+```text
+main
+drink
+dessert
+appetizer
+other
+```
+
+## `dish_courses`
+
+Lookup table for high-level menu courses.
+
+```text
+code
+label
+combo_priority
+created_at
+```
+
+Why this exists:
+
+- keeps course names consistent,
+- lets the backend build combos in a stable order,
+- avoids treating drinks/desserts/appetizers like main dishes.
 
 ## `dish_name_mappings`
 
@@ -123,7 +151,7 @@ ocr_result
 created_at
 ```
 
-Avoids re-running OCR/LLM when the same image or same menu text appears again.
+Avoids re-running OpenAI menu image parsing when the same image or same menu text appears again.
 
 ## `saved_restaurants`
 

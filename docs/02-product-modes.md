@@ -1,7 +1,7 @@
 # 02 — Product Modes
 
 MenuLens has **two core modes**. The key engineering rule that separates them is cost:
-saved data is nearly free, while OCR/LLM/image processing costs money.
+saved data is nearly free, while OpenAI vision/text calls and image processing cost money.
 
 > **Golden rule: Search restaurant first, scan menu second.**
 
@@ -9,7 +9,7 @@ saved data is nearly free, while OCR/LLM/image processing costs money.
 
 ## Mode A — Existing / Saved Restaurant
 
-User has already saved a restaurant in the app. This mode is **cheap and fast**: no OCR,
+User has already saved a restaurant in the app. This mode is **cheap and fast**: no image parsing,
 no menu re-parsing, minimal AI calls.
 
 **Flow**
@@ -55,7 +55,7 @@ User is at a new restaurant or wants to add a new menu.
 
 ## Why "search first, scan second"?
 
-Database search is essentially free. OCR + LLM + image processing have real cost. By
+Database search is essentially free. OpenAI vision/text calls + image processing have real cost. By
 forcing a lookup before any scan, we:
 
 - avoid uploading a menu only to discover the restaurant already exists,

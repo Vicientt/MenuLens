@@ -41,7 +41,7 @@ This is **not** a generic AI wrapper. It has:
 4. **Data foundation** — dish templates, menu database, restaurant memory.
 5. **AI used correctly** — AI parses and explains; it does *not* hallucinate calorie numbers.
 6. **Scalability story** — cache menu scans, dish mappings, and recommendations.
-7. **Cloud/SWE depth** — Next.js, FastAPI, Supabase, Cloud Run, LangChain, OCR, caching, storage.
+7. **Cloud/SWE depth** — Next.js, FastAPI, Supabase, Cloud Run, LangChain, OpenAI vision parsing, caching, storage.
 8. **Monetization path** — free scans + paid unlimited scans / compare mode / saved restaurants / photo adjustment later.
 
 ---
@@ -52,10 +52,10 @@ This is **not** a generic AI wrapper. It has:
 
 > MenuLens is a web app that helps fitness-conscious students and young adults decide
 > where to eat and what to order at local restaurants without nutrition labels, using
-> menu OCR, dish templates, calorie ranges, and goal-based recommendation.
+> menu image parsing, dish templates, calorie ranges, and goal-based recommendation.
 
 **Technical pitch:**
 
-> MenuLens uses a Next.js frontend, FastAPI backend, Supabase Postgres, OCR,
-> LangChain-powered menu parsing, and a deterministic recommendation engine built on
+> MenuLens uses a Next.js frontend, FastAPI backend, Supabase Postgres,
+> OpenAI-powered menu image parsing through LangChain, and a deterministic recommendation engine built on
 > dish templates and calorie ranges to recommend restaurant orders based on user goals.

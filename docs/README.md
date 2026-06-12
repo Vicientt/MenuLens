@@ -2,7 +2,7 @@
 
 > **MenuLens** is an *eating-out decision engine*: a web app that helps fitness-conscious
 > students and young adults decide **where to eat** and **what to order** at local
-> restaurants without nutrition labels — using menu OCR, dish templates, calorie
+> restaurants without nutrition labels — using menu image parsing, dish templates, calorie
 > ranges, and goal-based recommendation.
 
 This folder contains the full design of the project, split into focused documents so
@@ -27,6 +27,7 @@ If you are new to the project, read them in this order:
 11. [`09-mvp-scope.md`](./09-mvp-scope.md) — MVP scope, user flows, and final checklist.
 12. [`10-external-services.md`](./10-external-services.md) — API keys and third-party services.
 13. [`11-theme-and-design.md`](./11-theme-and-design.md) — Visual design system: colors, typography, components, tokens.
+14. [`12-nutrition-data-pipeline.md`](./12-nutrition-data-pipeline.md) — Reliable data sources and generated dish template pipeline.
 
 ---
 
@@ -37,7 +38,7 @@ If you are new to the project, read them in this order:
 | [`00-overview.md`](./00-overview.md) | Vision, problem statement, one-sentence pitches, why the project is strong. |
 | [`01-users-and-use-cases.md`](./01-users-and-use-cases.md) | Target users, example user queries, example output. |
 | [`02-product-modes.md`](./02-product-modes.md) | Mode A (saved restaurant) and Mode B (new menu) flows. |
-| [`03-architecture.md`](./03-architecture.md) | Frontend, backend, DB, auth, storage, AI, OCR, cache, hosting. |
+| [`03-architecture.md`](./03-architecture.md) | Frontend, backend, DB, auth, storage, AI, image parsing, cache, hosting. |
 | [`04-database-schema.md`](./04-database-schema.md) | Every table with columns and relationships. |
 | [`05-api-endpoints.md`](./05-api-endpoints.md) | REST endpoints, request/response shapes. |
 | [`features/`](./features/README.md) | One file per feature (Features 1–10). |
@@ -47,6 +48,7 @@ If you are new to the project, read them in this order:
 | [`09-mvp-scope.md`](./09-mvp-scope.md) | What is / is not in the MVP, user flows, checklist. |
 | [`10-external-services.md`](./10-external-services.md) | Required vs optional external APIs and keys. |
 | [`11-theme-and-design.md`](./11-theme-and-design.md) | Color palette, typography, component patterns, Tailwind/CSS tokens, accessibility. |
+| [`12-nutrition-data-pipeline.md`](./12-nutrition-data-pipeline.md) | Reliable nutrition sources, evidence tables, and generated dish template pipeline. |
 
 ---
 
@@ -55,7 +57,7 @@ If you are new to the project, read them in this order:
 | # | Feature | Doc |
 | --- | --- | --- |
 | 1 | Restaurant Lookup / Creation | [features/01-restaurant-lookup.md](./features/01-restaurant-lookup.md) |
-| 2 | Menu Upload & OCR | [features/02-menu-upload-ocr.md](./features/02-menu-upload-ocr.md) |
+| 2 | Menu Upload & OpenAI Vision Parse | [features/02-menu-upload-ocr.md](./features/02-menu-upload-ocr.md) |
 | 3 | Dish Classification | [features/03-dish-classification.md](./features/03-dish-classification.md) |
 | 4 | Dish Templates | [features/04-dish-templates.md](./features/04-dish-templates.md) |
 | 5 | Calorie Range Estimator | [features/05-calorie-estimator.md](./features/05-calorie-estimator.md) |
