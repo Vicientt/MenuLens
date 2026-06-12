@@ -6,7 +6,7 @@ The first MVP should **not** build everything.
 
 1. **Restaurant lookup/create** — user enters name + city + state; app checks DB.
 2. **Menu upload** — user uploads a menu photo if the restaurant has no menu.
-3. **OCR + menu parsing** — OCR extracts raw text; LangChain cleans into menu items.
+3. **Menu image parsing** — OpenAI vision extracts structured menu items and raw visible text.
 4. **Dish template matching** — menu items map to dish groups.
 5. **Recommendation engine** — app ranks dishes based on goal.
 6. **Calorie range** — app gives a range, not an exact number.
@@ -40,7 +40,7 @@ User opens app
 → restaurant not found
 → app creates restaurant
 → user uploads menu photo
-→ OCR reads menu
+→ OpenAI vision reads menu
 → LangChain parses menu items
 → user confirms menu
 → user chooses goal
@@ -88,7 +88,7 @@ Build these first:
 [ ] FastAPI backend
 [ ] Restaurant search/create endpoint
 [ ] Menu upload endpoint
-[ ] OCR pipeline
+[ ] OpenAI vision menu parser
 [ ] LangChain menu parser
 [ ] Menu item confirmation UI
 [ ] Recommendation engine

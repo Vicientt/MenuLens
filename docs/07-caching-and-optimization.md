@@ -1,6 +1,6 @@
 # 07 — Caching & Optimization
 
-The cost model: **database/cache is nearly free; OCR + LLM + image processing cost
+The cost model: **database/cache is nearly free; OpenAI vision/text calls + image processing cost
 money.** These six rules keep the app cheap and scalable.
 
 ---
@@ -15,14 +15,14 @@ Use dish template
 Use cached recommendation
 ```
 
-No OCR. Minimal LLM.
+No image parsing. Minimal LLM.
 
 ## Rule 2 — Hash every uploaded menu image
 
 If `image_hash` exists:
 
 ```text
-return existing parsed menu   (avoid OCR and LLM)
+return existing parsed menu   (avoid OpenAI vision/text calls)
 ```
 
 ## Rule 3 — Hash normalized menu text
@@ -85,7 +85,7 @@ Later:  Upstash Redis, Cloudflare KV
 
 | Table | Avoids | Keyed by |
 | --- | --- | --- |
-| `menu_scan_cache` | Re-running OCR / LLM parse | `image_hash`, `normalized_text_hash` |
+| `menu_scan_cache` | Re-running menu image parsing | `image_hash`, `normalized_text_hash` |
 | `dish_name_mappings` | Re-classifying dishes | `normalized_dish_name` |
 | `recommendation_cache` | Re-computing recommendations | restaurant + menu_version + goal bucket |
 

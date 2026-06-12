@@ -1,4 +1,4 @@
-# Feature 2 — Menu Upload & OCR
+# Feature 2 — Menu Upload & OpenAI Vision Parse
 
 ## Purpose
 
@@ -11,7 +11,7 @@ sách món có cấu trúc** (structured list of menu items).
 2. If the restaurant has no menu, user uploads a menu photo.
 3. App processes the image.
 4. App shows the list of items it read.
-5. User can confirm or lightly edit if OCR is wrong.
+5. User can confirm or lightly edit if parsing is wrong.
 
 ## Backend workflow
 
@@ -19,17 +19,17 @@ sách món có cấu trúc** (structured list of menu items).
 2. Generate `image_hash`.
 3. Check `menu_scan_cache`.
 4. If `image_hash` exists → reuse parsed menu.
-5. If not → run OCR → get raw menu text.
-6. Use LangChain + LLM to clean OCR text into structured JSON.
+5. If not → send the image to the OpenAI vision model through LangChain.
+6. Receive structured menu items plus raw visible menu text.
 7. Save `menus` and `menu_items` to the database.
 
 ## Tech stack
 
 - **Frontend:** Next.js file upload / camera upload
 - **Storage:** Supabase Storage (MVP) or Cloudflare R2 (later)
-- **OCR:** Tesseract OCR (MVP); Gemini Vision for better accuracy
+- **Image parsing:** OpenAI vision model through LangChain
 - **Backend:** FastAPI
-- **AI parsing:** LangChain + Gemini Flash / Gemini Flash-Lite
+- **AI parsing:** LangChain + OpenAI
 - **Database:** Supabase Postgres
 
 ## Required data
@@ -74,9 +74,9 @@ created_at
 
 ## Optimization
 
-- Same menu image already uploaded → **don't OCR again** (`image_hash`).
+- Same menu image already uploaded → **don't parse again** (`image_hash`).
 - Menu text matches an existing menu → **don't call the LLM again** (`normalized_text_hash`).
 
 ## Failure handling
 
-If the parser fails, show the **raw OCR text** and let the user manually edit menu items.
+If the parser fails, show any **raw visible text** captured and let the user manually edit menu items.

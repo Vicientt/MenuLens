@@ -9,7 +9,7 @@ Example:
 
 ```text
 fried_noodle:
-  examples: Pad Thai, Pad See Ew, Lo Mein
+  meal_course: main
   calorie range: 850–1300
   oil risk: high
   carb risk: high
@@ -19,18 +19,21 @@ fried_noodle:
 
 ## Dish groups (MVP)
 
-| # | dish_group | Examples | Calorie range |
+Examples and aliases are useful for classification, but they should live in
+`dish_name_mappings` or a taxonomy config, not in the runtime `dish_templates` table.
+
+| # | dish_group | meal_course | Calorie range |
 | --- | --- | --- | --- |
-| 1 | soup / light soup | Tom Yum, Miso Soup | 150–350 |
-| 2 | noodle_soup | Pho, Bun Bo Hue, Ramen, Udon | 600–1000 |
-| 3 | fried_noodle | Pad Thai, Pad See Ew, Lo Mein, Chow Mein | 850–1300 |
-| 4 | fried_rice | Thai/Chinese/Kimchi Fried Rice | 850–1400 |
-| 5 | rice_plate | Com Tam, Basil Chicken Rice, Teriyaki Rice | 650–1100 |
-| 6 | curry_with_rice | Thai Green/Red Curry, Indian/Japanese Curry | 800–1300 |
-| 7 | bowl | Chipotle Bowl, Bibibop Bowl, Poke Bowl | 600–1100 |
-| 8 | salad_or_light_side | Som Tam, Green Salad, Seaweed Salad | 100–400 |
-| 9 | fried_appetizer | Spring Rolls, Crab Rangoon, Tempura, Fried Dumplings | 300–800 |
-| 10 | sandwich_or_wrap | Banh Mi, Shawarma Wrap, Gyro, Sandwich | 500–1000 |
+| 1 | soup / light soup | appetizer | 150–350 |
+| 2 | noodle_soup | main | 600–1000 |
+| 3 | fried_noodle | main | 850–1300 |
+| 4 | fried_rice | main | 850–1400 |
+| 5 | rice_plate | main | 650–1100 |
+| 6 | curry_with_rice | main | 800–1300 |
+| 7 | bowl | main | 600–1100 |
+| 8 | salad_or_light_side | appetizer | 100–400 |
+| 9 | fried_appetizer | appetizer | 300–800 |
+| 10 | sandwich_or_wrap | main | 500–1000 |
 
 Foundation target also includes (see [build roadmap](../08-build-roadmap.md)):
 `grilled_plate`, `deep_fried_main`, `dessert`, `drink`, `side_starch`.
@@ -56,7 +59,7 @@ Foundation target also includes (see [build roadmap](../08-build-roadmap.md)):
 - 20–40 dish templates
 - dish group ranges
 - oil / carb / protein / fullness scores
-- sample dish examples per group
+- dish name aliases in `dish_name_mappings`
 
 ## Table
 
@@ -65,7 +68,7 @@ Foundation target also includes (see [build roadmap](../08-build-roadmap.md)):
 ```text
 id
 dish_group
-examples
+meal_course
 calorie_min
 calorie_max
 protein_score

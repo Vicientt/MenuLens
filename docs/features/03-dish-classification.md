@@ -39,7 +39,7 @@ Calorie estimate doesn't start from the dish name, it starts from
 ## Tech stack
 
 - LangChain
-- Gemini Flash-Lite
+- OpenAI text model
 - Supabase Postgres
 - Optional later: pgvector embedding search for similar dishes
 
@@ -50,7 +50,6 @@ Table `dish_templates` (see [Feature 4](./04-dish-templates.md)):
 ```text
 id
 dish_group
-examples
 calorie_min
 calorie_max
 protein_score

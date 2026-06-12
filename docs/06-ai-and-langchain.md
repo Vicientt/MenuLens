@@ -4,7 +4,7 @@
 
 LangChain **is** useful in the MVP. Use it for:
 
-1. OCR text cleanup
+1. OpenAI vision-based menu image parsing
 2. Structured menu JSON extraction
 3. Unknown dish classification
 4. Explanation generation
@@ -29,7 +29,7 @@ invents calorie numbers and never decides the ranking.
 The MVP workflow is mostly **linear**:
 
 ```text
-restaurant check → menu upload → OCR → parse → classify → recommend → explain
+restaurant check → menu upload → OpenAI vision parse → classify → recommend → explain
 ```
 
 This is handled fine by normal backend functions + LangChain. Avoiding LangGraph
@@ -61,7 +61,7 @@ LangGraph: later
 | Known dish (`Pad Thai → fried_noodle`) | ❌ No — use `dish_name_mappings` |
 | Unknown dish (`Khao Soi`) | ✅ Once, then save the mapping |
 | Every dish on a menu | ❌ Never call per-dish blindly |
-| OCR text cleanup / structured parse | ✅ Yes (cached by text hash) |
+| Menu image structured parse | ✅ Yes (cached by image/text hash) |
 | Explanation generation | ✅ Yes (cached by recommendation key) |
 
 See [`07-caching-and-optimization.md`](./07-caching-and-optimization.md) for the cache

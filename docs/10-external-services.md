@@ -2,10 +2,10 @@
 
 ## Required for MVP
 
-### 1. Gemini API key
+### 1. OpenAI API key
 
 Used for:
-- menu cleanup
+- menu image vision parse
 - structured JSON parsing
 - unknown dish classification
 - explanation generation
@@ -53,8 +53,10 @@ Used for:
 ## Suggested `.env` keys
 
 ```bash
-# Gemini
-GEMINI_API_KEY=
+# OpenAI
+OPENAI_API_KEY=
+OPENAI_MODEL=gpt-4o-mini
+OPENAI_VISION_MODEL=gpt-4o-mini
 
 # Supabase
 SUPABASE_URL=

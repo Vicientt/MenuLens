@@ -133,7 +133,7 @@ filling`. Selected chip = `primary` background.
 ### Menu upload
 
 Large dashed drop zone with camera icon, `border-dashed border-2`, primary tint on hover.
-Always followed by an editable confirmation list (OCR may be wrong).
+Always followed by an editable confirmation list (AI parsing may be wrong).
 
 ### Confidence indicator
 

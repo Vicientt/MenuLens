@@ -14,7 +14,7 @@ recommendation cache, enabling the cheap **Mode A** flow.
    - state
    - menu last updated
 3. User can pick a saved restaurant later.
-4. App uses the existing menu (no OCR, minimal LLM).
+4. App uses the existing menu (no image parsing, minimal LLM).
 
 ## Tech stack
 

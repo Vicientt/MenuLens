@@ -29,7 +29,7 @@ quickly.
 ## Tech stack
 
 - LangChain prompt template
-- Gemini Flash-Lite / Gemini Flash
+- OpenAI text model
 - FastAPI
 
 ## Required base — reason codes from the recommendation engine

@@ -32,7 +32,7 @@ drink
 side_starch
 ```
 
-Each template includes: `dish_group, examples, calorie_min, calorie_max, protein_score,
+Each template includes: `dish_group, meal_course, calorie_min, calorie_max, protein_score,
 fullness_score, oil_risk, carb_risk, confidence_default, reason`. This is the core
 knowledge base.
 
@@ -47,7 +47,7 @@ Do this **before** menu upload.
 ### Foundation 4 — Menu parsing pipeline
 
 ```text
-Upload menu image → OCR → LLM cleanup → structured menu_items → save to DB
+Upload menu image → OpenAI vision parse → structured menu_items → save to DB
 ```
 
 ### Foundation 5 — Recommendation engine
@@ -112,10 +112,11 @@ login
 
 UI flow: restaurant info → DB check → menu upload if needed → goal input → results.
 
-### Phase 3 — Menu OCR + LangChain parser
+### Phase 3 — Menu Image Parser + LangChain
 
-Implement Tesseract OCR, LangChain structured output parser, Gemini model call, JSON
-validation, error fallback. On parser failure → show raw OCR text and let the user edit.
+Implement OpenAI vision parsing through LangChain structured output, JSON validation,
+and an error fallback. On parser failure → show any raw visible text captured and let
+the user edit.
 
 ### Phase 4 — Dish classification + recommendation
 

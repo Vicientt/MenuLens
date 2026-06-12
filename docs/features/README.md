@@ -6,7 +6,7 @@ workflow**, **tech stack**, and **required data/tables**.
 | # | Feature | Doc | In MVP? |
 | --- | --- | --- | --- |
 | 1 | Restaurant Lookup / Creation | [01-restaurant-lookup.md](./01-restaurant-lookup.md) | ✅ |
-| 2 | Menu Upload & OCR | [02-menu-upload-ocr.md](./02-menu-upload-ocr.md) | ✅ |
+| 2 | Menu Upload & OpenAI Vision Parse | [02-menu-upload-ocr.md](./02-menu-upload-ocr.md) | ✅ |
 | 3 | Dish Classification | [03-dish-classification.md](./03-dish-classification.md) | ✅ |
 | 4 | Dish Templates | [04-dish-templates.md](./04-dish-templates.md) | ✅ |
 | 5 | Calorie Range Estimator | [05-calorie-estimator.md](./05-calorie-estimator.md) | ✅ |
@@ -19,7 +19,7 @@ workflow**, **tech stack**, and **required data/tables**.
 ## Dependency order
 
 ```text
-Feature 1 (restaurant) ─► Feature 2 (menu/OCR) ─► Feature 3 (classify)
+Feature 1 (restaurant) ─► Feature 2 (menu image parse) ─► Feature 3 (classify)
                                                        │
                           Feature 4 (templates) ───────┤
                                                        ▼
